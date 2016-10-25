@@ -1,7 +1,7 @@
 <h1 align="center">Welcome to the Trusis_Helper wiki!</h1>
 **Prerequisiti:**
 * Chrome/Firefox broswer (testati)
-* Tampermoneky 
+* Tampermoneky (estensione)
 
 Cliccare nello spazio intorno al nick del player e scegliere il ruolo secondo la numerazione:
 <p align="center"><img src="https://s12.postimg.org/68sj5em2l/Schermata_del_2016_10_25_19_22_23.png"><p>
