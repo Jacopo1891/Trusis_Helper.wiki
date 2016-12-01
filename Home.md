@@ -1,12 +1,20 @@
-<h1 align="center">Welcome to the Trusis_Helper wiki!</h1>
-**Prerequisiti:**
-* Chrome/Firefox broswer (testati)
-* Tampermoneky (estensione)
+## Trusis_Helper WIKI
 
-Cliccare nello spazio intorno al nick del player e scegliere il ruolo secondo la numerazione:
-<p align="center"><img src="https://s12.postimg.org/68sj5em2l/Schermata_del_2016_10_25_19_22_23.png"><p>
+Permette di aggiungere sull'immagine del giocatore il possibile ruolo:
+<p align="center"><img src="https://raw.githubusercontent.com/Jacopo1891/Trusis_Helper/master/demo/Trusis_Helper_Demo1.png"><p>
 
-Ruoli assegnati ai giocatori:
-<p align="center"><img src="https://s10.postimg.org/jeltmk6dl/Schermata_del_2016_10_25_19_23_17.png"><p>
+Possibilità di gestire note aggiuntive esportabili:
+<p align="center"><img src="https://raw.githubusercontent.com/Jacopo1891/Trusis_Helper/master/demo/Trusis_Helper_Demo2.png"><p>
 
+Installazione
+-------
+
+- Installare Tampermonkey sul broswer. ( <a href="https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=it">Chrome</a> , <a href="https://addons.mozilla.org/it/firefox/addon/tampermonkey/">Firefox</a> )
+- Installare su Tampermonkey Trusis_Helper ( <a class="minibutton" href="https://github.com/Jacopo1891/Trusis_Helper/raw/master/TRUSIS_HELPER.user.js">Clicca qui</a> )
+
+** Se al momento della ricerca di una partita non si visualizza l'elenco disabilitare temporaneamente il plugin da Tampermonkey.
+
+Come funziona
+-------
+<p align="center"><img src="https://raw.githubusercontent.com/Jacopo1891/Trusis_Helper/master/demo/Trusis_Helper_Demo0.gif"><p>
 
